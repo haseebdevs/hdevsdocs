@@ -1,0 +1,91 @@
+---
+title: "Writing Documentation"
+description: "Learn how to write effective documentation using Markdown and MDX"
+published: 2024-01-18
+---
+
+# Writing Documentation
+
+Writing clear, concise documentation is essential for sharing knowledge. This guide will help you create effective docs.
+
+## Markdown Basics
+
+### Headers
+
+Use `#`, `##`, and `###` for headers:
+
+```markdown
+# Main Title
+## Section
+### Subsection
+```
+
+### Text Formatting
+
+- **Bold**: `**text**` or `__text__`
+- *Italic*: `*text*` or `_text_`
+- `Inline code`: wrap in backticks
+- [Links](https://example.com): `[text](url)`
+
+### Code Blocks
+
+Use triple backticks with language identifier:
+
+```javascript
+const greet = (name) => {
+  console.log(`Hello, ${name}!`);
+};
+
+greet("DocHub");
+```
+
+```python
+def greet(name):
+    print(f"Hello, {name}!")
+
+greet("DocHub")
+```
+
+### Lists
+
+**Unordered:**
+- Item one
+- Item two
+- Item three
+
+**Ordered:**
+1. First step
+2. Second step
+3. Third step
+
+## Best Practices
+
+1. **Keep it Simple**: Use clear, concise language
+2. **Use Examples**: Include code samples when possible
+3. **Structure Well**: Use headers to organize content
+4. **Add Context**: Explain the "why" not just the "how"
+5. **Keep Updated**: Update docs when code changes
+
+## Organizing Your Content
+
+Group related topics together:
+
+```
+content/docs/
+├── getting-started/
+│   ├── introduction.mdx
+│   ├── installation.mdx
+│   └── quick-start.mdx
+├── guides/
+│   ├── writing-docs.mdx
+│   ├── mdx-components.mdx
+│   └── organizing-content.mdx
+└── advanced/
+    ├── custom-styling.mdx
+    ├── deployment.mdx
+    └── performance.mdx
+```
+
+## Next Steps
+
+Explore [Using MDX Components](/docs/guides/mdx-components) to enhance your documentation with interactive elements.
